@@ -73,7 +73,7 @@ This repository contains a complete reproducibility package for our intrusion de
 
 ## 📄 Paper Reference
 
-> **[Ghanshyam Chaturvedi et al.]. "Intrusion Detection in Wind Farm OT/SCADA Systems: A Comprehensive Evaluation of Zero-Shot and Supervised Learning Approaches." *[Journal Name]*, 2025.**
+> **[Ghanshyam Chaturvedi et al.]. "Multi-Modal Intrusion Detection for Wind Farm OT/SCADA: Wind-Turbine SCADA Dataset and Comparative Study of Temporal GNNs, LSTM, and XGBoost." *[Journal Name]*, 2025.**
 
 **Paper Link:** [Coming Soon]
 
@@ -673,8 +673,8 @@ If you use this code or data in your research, please cite:
 
 ```bibtex
 @article{intrusion_detection_wind_farm_2025,
-  title={Intrusion Detection in Wind Farm OT/SCADA Systems: A Comprehensive Evaluation of Zero-Shot and Supervised Learning Approaches},
-  author={Your Name and Collaborators},
+  title={Multi-Modal Intrusion Detection for Wind Farm OT/SCADA: Wind-Turbine SCADA Dataset and Comparative Study of Temporal GNNs, LSTM, and XGBoost},
+  author={Ghanshyam Chaturvedi},
   journal={Journal Name},
   year={2025},
   volume={XX},
